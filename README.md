@@ -1,1 +1,0 @@
-# Laborotorna_robota_7_BERDUTA_Daniil_PZ-21
